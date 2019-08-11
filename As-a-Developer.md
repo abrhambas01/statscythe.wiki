@@ -1,0 +1,1 @@
+You can use this tool to help yourself manage your static sites, from hosting your podcasts.
